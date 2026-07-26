@@ -1,0 +1,7 @@
+openai==1.14.0
+pandas==2.2.1
+streamlit==1.32.2
+matplotlib==3.8.3
+python-dotenv==1.0.1
+# Note: pyenergyplus is usually installed via the EnergyPlus installer or by appending the EnergyPlus folder to sys.path, but some versions are on PyPI.
+# If you don't have EnergyPlus installed, you will need to install it from https://energyplus.net/downloads

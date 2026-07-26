@@ -1,0 +1,25 @@
+timestamp,hour,indoor_temp,outdoor_temp,energy_consumption,setpoint,reasoning
+2026-07-26T22:58:02.048291,0,21.25,14.17,0.5,24.0,Maintaining baseline
+2026-07-26T22:58:03.355597,1,20.6,14.58,0.5,24.0,Maintaining baseline
+2026-07-26T22:58:04.673936,2,19.84,15.0,0.5,24.0,Maintaining baseline
+2026-07-26T22:58:06.003797,3,19.27,15.42,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:07.315594,4,18.97,15.83,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:08.596502,5,18.76,16.25,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:09.875035,6,18.39,16.67,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:11.167068,7,18.27,17.08,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:12.456953,8,18.01,17.5,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:13.741530,9,18.02,17.92,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:15.029555,10,18.15,18.33,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:16.427116,11,18.26,18.75,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:17.728076,12,18.47,19.17,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:19.025948,13,18.58,19.58,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:20.314995,14,18.63,20.0,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:21.597106,15,18.7,19.58,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:22.945590,16,18.76,19.17,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:24.236471,17,18.76,18.75,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:25.521745,18,18.55,18.33,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:26.806020,19,18.37,17.92,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:28.105732,20,18.21,17.5,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:29.398984,21,17.91,17.08,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:30.688600,22,17.96,16.67,0.5,24.0,"Too cold, raising setpoint to save energy"
+2026-07-26T22:58:31.975175,23,17.87,16.25,0.5,24.0,"Too cold, raising setpoint to save energy"
